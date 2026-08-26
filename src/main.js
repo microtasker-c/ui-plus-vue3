@@ -13,12 +13,15 @@ import { fas } from '@fortawesome/free-solid-svg-icons'
 
 // 引入自定义组件
 import Icon from './components/Icon/Icon.vue'
+import Dialog from './components/Dialog/Dialog.vue'
+
 library.add(fas)
 
 const app = createApp(App)
 
 app.component('font-awesome-icon', FontAwesomeIcon)
 app.component('Plus-Icon', Icon)
+app.component('Plus-Dialog', Dialog)
 
 app.use(router)
 
